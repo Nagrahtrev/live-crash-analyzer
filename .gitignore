@@ -1,0 +1,11 @@
+# Python
+__pycache__/
+*.py[cod]
+.venv/
+venv/
+
+# 真实 Crash Report 数据
+*.zip
+
+# 调试输出
+*.log
